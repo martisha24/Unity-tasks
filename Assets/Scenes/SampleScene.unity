@@ -250,7 +250,7 @@ Transform:
   m_GameObject: {fileID: 168556666}
   serializedVersion: 2
   m_LocalRotation: {x: -0.087172374, y: 0.8995906, z: -0.21045245, w: -0.3726226}
-  m_LocalPosition: {x: 5.3464026, y: 2.9457414, z: 2.2418475}
+  m_LocalPosition: {x: 0, y: 1, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -501,6 +501,52 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 17.563467, y: 0.00000043495947, z: -0.049457297}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &693405263
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 693405265}
+  - component: {fileID: 693405264}
+  m_Layer: 0
+  m_Name: DistanceController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &693405264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 693405263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b11899172729b498843eb03645b3ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DistanceZone
+  user: {fileID: 168556670}
+  target: {fileID: 1504642623}
+--- !u!4 &693405265
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 693405263}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.04137, y: 0.7, z: 3.04137}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1161,6 +1207,8 @@ GameObject:
   - component: {fileID: 1504642621}
   - component: {fileID: 1504642620}
   - component: {fileID: 1504642624}
+  - component: {fileID: 1504642626}
+  - component: {fileID: 1504642625}
   m_Layer: 0
   m_Name: Cubic
   m_TagString: Untagged
@@ -1268,13 +1316,40 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1504642619}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aec7ca8168550fe418579f4531174730, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControllerState
   indicator: {fileID: 1359186142}
   mode: 2
+--- !u!114 &1504642625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1504642619}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99b11899172729b498843eb03645b3ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DistanceZone
+  user: {fileID: 0}
+  target: {fileID: 0}
+--- !u!114 &1504642626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1504642619}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02533780733c32e48a35163d30551098, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamageOnThreshold
+  baseDamage: 7
 --- !u!1 &1731995526
 GameObject:
   m_ObjectHideFlags: 0
@@ -1382,3 +1457,4 @@ SceneRoots:
   - {fileID: 918390905}
   - {fileID: 339812126}
   - {fileID: 2022895091}
+  - {fileID: 693405265}
