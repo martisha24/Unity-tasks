@@ -2,3 +2,12 @@ Library/
 Temp/
 Logs/
 UserSettings/
+.vs/ *.csproj *.sln *.slnx [Ll]ibrary/ [Tt]emp/ [Ll]ogs/ [Uu]ser[Ss]ettings/
+.vs/
+*.csproj
+*.sln
+*.slnx
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
